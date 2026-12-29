@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-26)
+## Unreleased (2026-12-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`6d83412`](https://github.com/stdlib-js/stdlib/commit/6d83412e2f3f70f526d7e25066a2c56312a0d2e2) - **chore:** clean-up [(#17909)](https://github.com/stdlib-js/stdlib/pull/17909) _(by Philipp Burckhardt)_
 -   [`b7ad899`](https://github.com/stdlib-js/stdlib/commit/b7ad8998c9f914b92976cf5c4cdc860572bd87dd) - **chore:** clean-up [(#16437)](https://github.com/stdlib-js/stdlib/pull/16437) _(by Philipp Burckhardt)_
 -   [`9ec2106`](https://github.com/stdlib-js/stdlib/commit/9ec21065a7e1a28bbce383e6a740c8c8f33bb317) - **test:** migrate `stats/pcorrtest` to ULP-based assertions [(#16193)](https://github.com/stdlib-js/stdlib/pull/16193) _(by Athan Reines)_
 -   [`e88fed7`](https://github.com/stdlib-js/stdlib/commit/e88fed78fbf6aaf1043cb4489e3af510007b5dd0) - **bench:** refactor to use string interpolation in `@stdlib/stats` [(#11396)](https:-/github.com/stdlib-js/stdlib/pull/11396) _(by Karan Anand)_
